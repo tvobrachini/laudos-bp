@@ -1,0 +1,9 @@
+{
+  "name": "Laudos BP — Vistorias e Laudos",
+  "short_name": "Laudos BP",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f6f5",
+  "theme_color": "#0f5e4b",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
